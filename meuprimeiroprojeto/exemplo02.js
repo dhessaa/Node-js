@@ -1,0 +1,6 @@
+console.log("-----Dados Cadastrais-----")
+console.log("Nome: Taynara Santos Sousa")
+console.log("Data de nascimento: 31/07/2002")
+console.log("Formação: Estudante de Ads")
+console.log("Email: taynarasantosousa09@gmail.com")
+console.log("Github: taynarasantossousa")
